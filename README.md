@@ -1,4 +1,3 @@
-<img width="1600" height="858" alt="project1-ping-test png" src="https://github.com/user-attachments/assets/2a03f890-6e05-4f5e-8747-4f091a56f1b9" />
 # Cybersecurity Home Lab
 
 ## Overview
@@ -33,7 +32,8 @@ Im a second-year engineering student who is diving into the world of cybersecuri
 Kali successfully reached Metasploitable. Kali sent 20 ICMP echo requests, and Metasploitable sent back an echo reply to each one of them, proving that the two machines are connected over the host-only network. Kali showed the following data:
 **20 packets transmitted, 20 received, 0% packet loss** (average round trip ~0.5 ms).
 
-![Ping test from Kali to Metasploitable](project1-ping-test.jpeg)
+<img width="1600" height="858" alt="project1-ping-test png" src="https://github.com/user-attachments/assets/2a03f890-6e05-4f5e-8747-4f091a56f1b9" />
+
 
 ## Problems & Fixes
 - **VM crashed ("Aborted") while taking a snapshot.** I took the snapshot while Kali was running, so VirtualBox tried to save all 4 GB of its RAM to my hard drive (HDD), which failed.
