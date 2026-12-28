@@ -1,3 +1,4 @@
+<img width="1600" height="858" alt="project1-ping-test png" src="https://github.com/user-attachments/assets/2a03f890-6e05-4f5e-8747-4f091a56f1b9" />
 # Cybersecurity Home Lab
 
 ## Overview
